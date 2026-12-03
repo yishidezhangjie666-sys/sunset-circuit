@@ -1,8 +1,8 @@
 # Sunset Circuit
 
 [![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/competitions/best-racing-game-20261202-2000)
-[![Rank](https://make.fun/badge/best-racing-game-20261202-2000/local/sunset-circuit/rank.svg)](https://make.fun/competitions/best-racing-game-20261202-2000)
-[![Reward](https://make.fun/badge/best-racing-game-20261202-2000/local/sunset-circuit/reward.svg)](https://make.fun/competitions/best-racing-game-20261202-2000)
+[![Rank](https://make.fun/badge/best-racing-game-20261202-2000/yishidezhangjie666-sys/sunset-circuit/rank.svg)](https://make.fun/competitions/best-racing-game-20261202-2000)
+[![Reward](https://make.fun/badge/best-racing-game-20261202-2000/yishidezhangjie666-sys/sunset-circuit/reward.svg)](https://make.fun/competitions/best-racing-game-20261202-2000)
 
 An original offline 2D Canvas racing game. Golden light, a flowing S-bend, a tight hook and a long start/finish straight. Drive the gold car against three opponents over three laps. Brake before corners, balance the slide and stay off the grass.
 
